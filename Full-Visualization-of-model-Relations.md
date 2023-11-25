@@ -1,1 +1,1 @@
-https://github.com/whomping-willow/OBE/blob/main/my_project_visualized.png
+![](https://github.com/whomping-willow/OBE/blob/main/my_project_visualized.png)

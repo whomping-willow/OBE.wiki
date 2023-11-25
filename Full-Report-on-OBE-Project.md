@@ -1,14 +1,1 @@
-\documentclass{article}
-\usepackage[utf8]{inputenc}
-
-\title{OBE-Based Result Management System}
-\author{Iffat Ara Sanzida}
-\date{September 2022}
-
-\begin{document}
-
-\maketitle
-
-\section{Abstract}
-
-\end{document}
+[https://drive.google.com/file/d/1g6n7ZHpaCVXVtJh7KMa2xIGL7vevxTLS/view?usp=sharing](https://drive.google.com/file/d/1g6n7ZHpaCVXVtJh7KMa2xIGL7vevxTLS/view?usp=sharing)
